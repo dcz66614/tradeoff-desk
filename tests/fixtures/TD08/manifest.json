@@ -1,0 +1,14 @@
+{
+  "caseId": "TD08",
+  "title": "重复语义候选",
+  "subcases": [
+    {
+      "id": "TD08-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "集合不变，见证候选增加。"
+    }
+  ]
+}

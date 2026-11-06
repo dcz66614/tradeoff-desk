@@ -1,0 +1,7 @@
+[
+  {
+    "op": "setConditionMode",
+    "conditionId": "C2",
+    "mode": "locked"
+  }
+]

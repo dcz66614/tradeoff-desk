@@ -1,0 +1,54 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "A",
+      "status": "needs_check",
+      "failedConditionIds": [],
+      "unknownConditionIds": [
+        "C2"
+      ]
+    },
+    {
+      "optionId": "B",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1"
+      ],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [],
+  "possibleFrontier": [
+    {
+      "relaxedConditionIds": [],
+      "satisfiedOptionIds": [],
+      "pendingOptions": [
+        {
+          "optionId": "A",
+          "unknownConditionIds": [
+            "C2"
+          ]
+        }
+      ]
+    }
+  ],
+  "confirmedFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C2"
+      ],
+      "satisfiedOptionIds": [
+        "A"
+      ],
+      "pendingOptions": []
+    }
+  ],
+  "assertions": {
+    "noteUtf16Lengths": {
+      "A/C2": 11,
+      "B/C2": 5
+    },
+    "roundtripPreservesNotes": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "final": {
+    "roundtripEqual": true
+  },
+  "steps": [
+    {
+      "serialized": true
+    },
+    {
+      "parsedEqual": true
+    }
+  ]
+}

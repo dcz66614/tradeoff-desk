@@ -1,0 +1,152 @@
+/* P013 取舍台 Tradeoff Desk — App 层样式（T010，SPEC 1.0.0）。
+ *
+ * 来源：PROJECT_BOOK.md §7.1（顶部持续显示标题、保存矩阵、清空按钮）、
+ * §7.3（预览对照：被放宽列删除线 +“本次不参与筛选”）、§7.4（状态文案）。
+ * 只负责 App 顶栏、导出工具条、通知、定位高亮与预览对照；输入段与结果段
+ * 样式仍归 input.css / results.css。颜色只作辅助，文字始终在场。
+ */
+
+.app-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 0;
+  margin-bottom: 0.5rem;
+  background: #fff;
+  border-bottom: 1px solid #d7dee8;
+}
+
+.app-topbar h1 {
+  margin: 0;
+}
+
+.app-topbar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.app-topbar__actions button,
+.app-import-label {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #5b6b82;
+  border-radius: 4px;
+  background: #fff;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.app-topbar__actions button:hover,
+.app-import-label:hover {
+  background: #eef2f7;
+}
+
+.app-topbar__actions button:focus-visible,
+.app-import-label:focus-visible {
+  outline: 2px solid #2f5d8a;
+  outline-offset: 2px;
+}
+
+/* 文件输入用 label 触发，输入框本身视觉隐藏但仍可聚焦操作。 */
+.app-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.app-notice {
+  padding: 0.6rem 0.9rem;
+  margin: 0.75rem 0;
+  border-radius: 4px;
+  border: 1px solid #5b6b82;
+  background: #eef2f7;
+}
+
+.app-notice--error {
+  border-color: #9c3d3d;
+  background: #fbeeee;
+}
+
+.app-export {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #d7dee8;
+}
+
+.app-export__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.app-export__actions button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #5b6b82;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.app-export__actions button:hover {
+  background: #eef2f7;
+}
+
+.app-export__actions button:focus-visible {
+  outline: 2px solid #2f5d8a;
+  outline-offset: 2px;
+}
+
+.app-copy-fallback {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: 1px solid #9c6b1e;
+  border-radius: 4px;
+  background: #fdf6e8;
+}
+
+.app-copy-fallback textarea {
+  display: block;
+  width: 100%;
+  min-height: 12rem;
+  font: inherit;
+  margin: 0.5rem 0;
+}
+
+/* 定位高亮：描边 + 底色双重提示，3 秒后由 App 移除。 */
+.app-locate-highlight {
+  outline: 3px solid #2f5d8a;
+  outline-offset: 2px;
+  background: #fff3cd;
+}
+
+/* 预览对照：只读对照条，不改数据、不改格子原状态。 */
+.preview-compare {
+  margin-top: 1.5rem;
+  padding: 0.9rem;
+  border: 1px solid #5b6b82;
+  border-radius: 4px;
+  background: #f7f9fb;
+}
+
+.preview-compare s {
+  color: #5b6b82;
+}
+
+.preview-compare__relaxed {
+  margin: 0.5rem 0;
+}
+
+.preview-compare__list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}

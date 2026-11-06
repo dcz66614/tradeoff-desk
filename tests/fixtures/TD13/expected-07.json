@@ -1,0 +1,14 @@
+{
+  "final": {
+    "phase": "draft",
+    "dataRevision": 1,
+    "analysis": null
+  },
+  "steps": [
+    {
+      "error": {
+        "code": "NOT_ANALYZED"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "caseId": "TD07",
+  "title": "极小集合大小不同及 32 组结果子例",
+  "subcases": [
+    {
+      "id": "TD07-01",
+      "kind": "analysis",
+      "input": "input-01.json",
+      "actions": null,
+      "expected": "expected-01.json",
+      "notes": "排除组大小 1 与 2 并存；C1 locked 使两前沿为空。"
+    },
+    {
+      "id": "TD07-02",
+      "kind": "analysis",
+      "input": "input-02.json",
+      "actions": null,
+      "expected": "expected-02.json",
+      "notes": "路线大小 1 与 3 并存。"
+    },
+    {
+      "id": "TD07-32-groups",
+      "kind": "analysis",
+      "input": "input-32-groups.json",
+      "actions": null,
+      "expected": "expected-32-groups.json",
+      "notes": "5 候选 × 10 条件，每对取一，共 32 个排除组；两类前沿各 5 条路线。"
+    }
+  ]
+}

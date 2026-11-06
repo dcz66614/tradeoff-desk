@@ -1,0 +1,14 @@
+{
+  "caseId": "TD09",
+  "title": "条件与候选换序",
+  "subcases": [
+    {
+      "id": "TD09-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "结果集合语义不变；expected 与 TD01 字节相同。"
+    }
+  ]
+}

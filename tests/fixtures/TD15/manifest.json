@@ -1,0 +1,38 @@
+{
+  "caseId": "TD15",
+  "title": "导出全部结果与再导入矩阵",
+  "subcases": [
+    {
+      "id": "TD15-01",
+      "kind": "workflow",
+      "input": "input-01.json",
+      "actions": "actions-01.json",
+      "expected": "expected-01.json",
+      "notes": "导出完整 / 往返等价 / 序列化顺序。"
+    },
+    {
+      "id": "TD15-02",
+      "kind": "workflow",
+      "input": "input-02.json",
+      "actions": "actions-02.json",
+      "expected": "expected-02.json",
+      "notes": "导出完整 / 往返等价 / 序列化顺序。"
+    },
+    {
+      "id": "TD15-03",
+      "kind": "workflow",
+      "input": "input-03.json",
+      "actions": "actions-03.json",
+      "expected": "expected-03.json",
+      "notes": "导出完整 / 往返等价 / 序列化顺序。"
+    },
+    {
+      "id": "TD15-04",
+      "kind": "workflow",
+      "input": "input-04.json",
+      "actions": "actions-04.json",
+      "expected": "expected-04.json",
+      "notes": "导出完整 / 往返等价 / 序列化顺序。"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "不同大小的放宽路线",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "条件1",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C2",
+      "label": "条件2",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C3",
+      "label": "条件3",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C4",
+      "label": "条件4",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C5",
+      "label": "条件5",
+      "mode": "negotiable"
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "label": "方案甲"
+    },
+    {
+      "id": "B",
+      "label": "方案乙"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "A",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C2",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C3",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C4",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C5",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C3",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C4",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C5",
+      "state": "fail",
+      "note": ""
+    }
+  ]
+}

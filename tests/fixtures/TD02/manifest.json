@@ -1,0 +1,14 @@
+{
+  "caseId": "TD02",
+  "title": "B 的 C2 改未知",
+  "subcases": [
+    {
+      "id": "TD02-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "空 possible 路线不压掉 confirmed 路线。"
+    }
+  ]
+}

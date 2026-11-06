@@ -1,0 +1,14 @@
+{
+  "caseId": "TD04",
+  "title": "全部满足",
+  "subcases": [
+    {
+      "id": "TD04-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "无排除组，两前沿各含空集合。"
+    }
+  ]
+}

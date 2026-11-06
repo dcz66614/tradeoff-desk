@@ -1,0 +1,14 @@
+{
+  "caseId": "TD05",
+  "title": "全部未知且含锁定",
+  "subcases": [
+    {
+      "id": "TD05-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "possible 空集合，confirmed 空数组。"
+    }
+  ]
+}

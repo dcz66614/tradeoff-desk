@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "固定种子 118",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "条件1",
+      "mode": "locked"
+    },
+    {
+      "id": "C2",
+      "label": "条件2",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C3",
+      "label": "条件3",
+      "mode": "locked"
+    },
+    {
+      "id": "C4",
+      "label": "条件4",
+      "mode": "locked"
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "label": "候选1"
+    },
+    {
+      "id": "O2",
+      "label": "候选2"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "O1",
+      "conditionId": "C1",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C3",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C4",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C3",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C4",
+      "state": "pass",
+      "note": ""
+    }
+  ]
+}

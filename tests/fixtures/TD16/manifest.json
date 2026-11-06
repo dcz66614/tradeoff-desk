@@ -1,0 +1,22 @@
+{
+  "caseId": "TD16",
+  "title": "HTML 样字符串与中文输入",
+  "subcases": [
+    {
+      "id": "TD16-01",
+      "kind": "analysis",
+      "input": "input-01.json",
+      "actions": null,
+      "expected": "expected-01.json",
+      "notes": "备注含 HTML 标签原文，只作文本，不执行。"
+    },
+    {
+      "id": "TD16-02",
+      "kind": "analysis",
+      "input": "input-02.json",
+      "actions": null,
+      "expected": "expected-02.json",
+      "notes": "中文输入含代理对字符与表情，不丢字；长度按 UTF-16 代码单元计。"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+/* P013 取舍台 Tradeoff Desk — 结果段样式（T008，SPEC 1.0.0）。
+ *
+ * 来源：PROJECT_BOOK.md §7.1、§7.4。
+ * 主色蓝灰；待核实（未知）琥珀色、已排除（不满足）柔红——颜色只作辅助，
+ * 状态始终同时以文字与符号表示。焦点顺序跟随视觉顺序，键盘可达。
+ * 样式只由 ResultsSection 导入（不改 main.tsx 与全局基础样式）。
+ */
+
+.results-section {
+  margin-top: 2rem;
+}
+
+.results-section__heading {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+}
+
+.results-section__status {
+  background: #f1f5f9;
+  border-left: 0.25rem solid #64748b;
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.results-section__locked-note {
+  background: #fef3c7;
+  border-left: 0.25rem solid #d97706;
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.results-section__tradeoff {
+  margin-top: 2rem;
+}
+
+/* 三类候选分组：文字 + 符号，颜色只作辅助。 */
+.results-groups {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 1.5rem;
+}
+
+.results-group {
+  border: 1px solid #94a3b8;
+  border-radius: 0.25rem;
+  padding: 0.75rem;
+}
+
+.results-group--satisfied {
+  border-left: 0.25rem solid #475569;
+}
+
+.results-group--needs_check {
+  border-left: 0.25rem solid #d97706;
+}
+
+.results-group--excluded {
+  border-left: 0.25rem solid #e11d48;
+}
+
+.results-group__title {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.results-group__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.results-group__item {
+  margin-bottom: 0.5rem;
+}
+
+.results-group__option {
+  font-weight: 600;
+}
+
+.results-group__reason {
+  display: block;
+  margin-top: 0.125rem;
+}
+
+.results-group__locate {
+  background: none;
+  border: none;
+  color: #1d4ed8;
+  cursor: pointer;
+  font: inherit;
+  padding: 0 0.125rem;
+  text-decoration: underline;
+}
+
+/* 已知排除组。 */
+.results-exclusions {
+  margin-bottom: 1rem;
+}
+
+.results-exclusions__title {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+}
+
+.results-exclusions__note,
+.results-exclusions__empty {
+  color: #475569;
+  margin: 0 0 0.5rem;
+}
+
+.results-exclusions__list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.results-exclusions__item {
+  margin-bottom: 0.75rem;
+}
+
+.results-exclusions__group {
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.results-exclusions__witnesses {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+/* 两类前沿分区。 */
+.results-frontier {
+  border: 1px solid #94a3b8;
+  border-radius: 0.25rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+}
+
+.results-frontier__title {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+}
+
+.results-frontier__subtitle,
+.results-frontier__help,
+.results-frontier__empty {
+  color: #475569;
+  margin: 0 0 0.5rem;
+}
+
+.results-frontier__list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+/* 单条路线卡片。 */
+.results-route {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.25rem;
+  padding: 0.75rem;
+}
+
+.results-route--selected {
+  border-color: #1d4ed8;
+  border-width: 2px;
+}
+
+.results-route__title {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.results-route__retained,
+.results-route__satisfied,
+.results-route__zero-retained {
+  margin: 0 0 0.5rem;
+}
+
+.results-route__relaxed-title,
+.results-route__pending-title {
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.results-route__relaxed-list,
+.results-route__pending-list {
+  margin: 0 0 0.5rem;
+  padding-left: 1.25rem;
+}
+
+.results-route__unknown-note {
+  background: #fef3c7;
+  border-left: 0.25rem solid #d97706;
+  margin: 0 0 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.results-route__error {
+  background: #fff1f2;
+  border-left: 0.25rem solid #e11d48;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+}
+
+.results-route__selected {
+  background: #eff6ff;
+  border-left: 0.25rem solid #1d4ed8;
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0.75rem;
+}
+
+/* 通用控件：原生按钮，键盘 Tab 可达，焦点可见。 */
+.results__expand,
+.results-route__preview {
+  border: 1px solid #64748b;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font: inherit;
+  padding: 0.375rem 0.75rem;
+}
+
+.results__expand:focus-visible,
+.results-route__preview:focus-visible,
+.results-group__locate:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+/* 390 宽：三组纵向叠放；宽屏三列并排。 */
+@media (max-width: 600px) {
+  .results-groups {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "code": "INCOMPLETE_MATRIX",
+  "path": "cells",
+  "preservesCurrent": true,
+  "messageContains": [
+    "B",
+    "C4"
+  ]
+}

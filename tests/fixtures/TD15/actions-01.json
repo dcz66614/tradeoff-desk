@@ -1,0 +1,11 @@
+[
+  {
+    "op": "analyze"
+  },
+  {
+    "op": "exportAnalysisJSON"
+  },
+  {
+    "op": "exportAnalysisMD"
+  }
+]

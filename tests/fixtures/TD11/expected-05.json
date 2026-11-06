@@ -1,0 +1,8 @@
+{
+  "code": "DUPLICATE_ID",
+  "path": "options[3].id",
+  "preservesCurrent": true,
+  "messageContains": [
+    "A"
+  ]
+}

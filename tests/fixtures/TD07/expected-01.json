@@ -1,0 +1,72 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "P",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1",
+        "C2"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "Q",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1",
+        "C3"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "R",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [
+    {
+      "conditionIds": [
+        "C1"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "P",
+            "Q",
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C3"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "P"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "Q"
+          ]
+        }
+      ]
+    }
+  ],
+  "possibleFrontier": [],
+  "confirmedFrontier": []
+}

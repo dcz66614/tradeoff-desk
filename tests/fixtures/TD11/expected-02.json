@@ -1,0 +1,9 @@
+{
+  "code": "DUPLICATE_ID",
+  "path": "cells[12]",
+  "preservesCurrent": true,
+  "messageContains": [
+    "B",
+    "C2"
+  ]
+}

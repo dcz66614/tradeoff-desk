@@ -1,0 +1,28 @@
+{
+  "final": {
+    "importApplied": false,
+    "cleared": true,
+    "sessionIdChanged": true,
+    "phase": "draft",
+    "doc": {
+      "schemaVersion": "1.0.0",
+      "title": "",
+      "conditions": [],
+      "options": [],
+      "cells": []
+    }
+  },
+  "steps": [
+    {
+      "importPending": true
+    },
+    {
+      "cleared": true,
+      "sessionIdChanged": true,
+      "importPending": true
+    },
+    {
+      "importApplied": false
+    }
+  ]
+}

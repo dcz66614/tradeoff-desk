@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "固定种子 158",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "条件1",
+      "mode": "negotiable"
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "label": "候选1"
+    },
+    {
+      "id": "O2",
+      "label": "候选2"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "O1",
+      "conditionId": "C1",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C1",
+      "state": "unknown",
+      "note": ""
+    }
+  ]
+}

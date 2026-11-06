@@ -1,0 +1,12 @@
+# P013 取舍台 .gitignore（T001）
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+coverage/
+*.tsbuildinfo
+.DS_Store
+*.local
+.env*

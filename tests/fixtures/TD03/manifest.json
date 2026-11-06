@@ -1,0 +1,14 @@
+{
+  "caseId": "TD03",
+  "title": "全部 C1 失败",
+  "subcases": [
+    {
+      "id": "TD03-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "锁定排除，不能放宽。"
+    }
+  ]
+}

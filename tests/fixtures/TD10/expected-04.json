@@ -1,0 +1,30 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "X",
+      "status": "satisfied",
+      "failedConditionIds": [],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [],
+  "possibleFrontier": [
+    {
+      "relaxedConditionIds": [],
+      "satisfiedOptionIds": [
+        "X"
+      ],
+      "pendingOptions": []
+    }
+  ],
+  "confirmedFrontier": [
+    {
+      "relaxedConditionIds": [],
+      "satisfiedOptionIds": [
+        "X"
+      ],
+      "pendingOptions": []
+    }
+  ]
+}

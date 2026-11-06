@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "工作坊形式选择",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "无需参与者登录",
+      "mode": "locked"
+    },
+    {
+      "id": "C2",
+      "label": "三十分钟内",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C3",
+      "label": "每人有实操",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C4",
+      "label": "可导出个人作品",
+      "mode": "negotiable"
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "label": "屏幕演示"
+    },
+    {
+      "id": "B",
+      "label": "结对练习"
+    },
+    {
+      "id": "C",
+      "label": "账号制实验"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "A",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C3",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C4",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C2",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C3",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C4",
+      "state": "unknown",
+      "note": "<script>alert(1)</script><img src=x onerror=alert(2)>"
+    },
+    {
+      "optionId": "C",
+      "conditionId": "C1",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "C",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "C",
+      "conditionId": "C3",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "C",
+      "conditionId": "C4",
+      "state": "pass",
+      "note": ""
+    }
+  ]
+}

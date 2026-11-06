@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "中文输入",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "需要提前报名",
+      "mode": "locked"
+    },
+    {
+      "id": "C2",
+      "label": "提供午餐",
+      "mode": "negotiable"
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "label": "上午场"
+    },
+    {
+      "id": "B",
+      "label": "下午场"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "A",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "A",
+      "conditionId": "C2",
+      "state": "unknown",
+      "note": "问了主办方，待回复𠮷"
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C1",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "B",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": "含素食😀"
+    }
+  ]
+}

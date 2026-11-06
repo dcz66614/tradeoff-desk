@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "固定种子 138",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "条件1",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C2",
+      "label": "条件2",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C3",
+      "label": "条件3",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C4",
+      "label": "条件4",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C5",
+      "label": "条件5",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C6",
+      "label": "条件6",
+      "mode": "locked"
+    },
+    {
+      "id": "C7",
+      "label": "条件7",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C8",
+      "label": "条件8",
+      "mode": "negotiable"
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "label": "候选1"
+    },
+    {
+      "id": "O2",
+      "label": "候选2"
+    },
+    {
+      "id": "O3",
+      "label": "候选3"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "O1",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C3",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C4",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C5",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C6",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C7",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O1",
+      "conditionId": "C8",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C1",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C3",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C4",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C5",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C6",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C7",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O2",
+      "conditionId": "C8",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C2",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C3",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C4",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C5",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C6",
+      "state": "unknown",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C7",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "O3",
+      "conditionId": "C8",
+      "state": "unknown",
+      "note": ""
+    }
+  ]
+}

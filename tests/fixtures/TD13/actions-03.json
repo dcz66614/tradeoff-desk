@@ -1,0 +1,8 @@
+[
+  {
+    "op": "setCellNote",
+    "optionId": "B",
+    "conditionId": "C4",
+    "note": "已核实"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "op": "beginImport",
+    "file": "import-doc.json"
+  },
+  {
+    "op": "setCell",
+    "optionId": "A",
+    "conditionId": "C3",
+    "state": "pass"
+  },
+  {
+    "op": "completeImport"
+  }
+]

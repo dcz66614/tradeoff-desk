@@ -1,0 +1,22 @@
+{
+  "final": {
+    "phase": "draft",
+    "dataRevision": 2,
+    "analysis": null,
+    "selection": null
+  },
+  "steps": [
+    {
+      "phase": "draft",
+      "dataRevision": 2,
+      "analysisRevision": null,
+      "analysis": null,
+      "selection": null
+    },
+    {
+      "error": {
+        "code": "STALE_ANALYSIS"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "code": "INVALID_SCHEMA",
+  "path": "schemaVersion",
+  "preservesCurrent": true,
+  "messageContains": [
+    "2.0.0"
+  ]
+}

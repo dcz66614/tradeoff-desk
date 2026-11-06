@@ -1,0 +1,10 @@
+[
+  {
+    "op": "selectRoute",
+    "frontier": "confirmed",
+    "relaxedConditionIds": [
+      "C2",
+      "C4"
+    ]
+  }
+]

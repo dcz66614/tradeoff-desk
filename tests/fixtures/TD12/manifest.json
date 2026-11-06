@@ -1,0 +1,142 @@
+{
+  "caseId": "TD12",
+  "title": "非法 UTF-8、schema、超限",
+  "subcases": [
+    {
+      "id": "TD12-01",
+      "kind": "validation",
+      "input": "input-01.bin",
+      "actions": null,
+      "expected": "expected-01.json",
+      "notes": "原始字节含非法 UTF-8。"
+    },
+    {
+      "id": "TD12-02",
+      "kind": "validation",
+      "input": "input-02.txt",
+      "actions": null,
+      "expected": "expected-02.json",
+      "notes": "截断的 JSON 文本。"
+    },
+    {
+      "id": "TD12-03",
+      "kind": "validation",
+      "input": "input-03.json",
+      "actions": null,
+      "expected": "expected-03.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（schemaVersion）。"
+    },
+    {
+      "id": "TD12-04",
+      "kind": "validation",
+      "input": "input-04.json",
+      "actions": null,
+      "expected": "expected-04.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（comment）。"
+    },
+    {
+      "id": "TD12-05",
+      "kind": "validation",
+      "input": "input-05.json",
+      "actions": null,
+      "expected": "expected-05.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（cells[0].extra）。"
+    },
+    {
+      "id": "TD12-06",
+      "kind": "validation",
+      "input": "input-06.json",
+      "actions": null,
+      "expected": "expected-06.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（options[0].id）。"
+    },
+    {
+      "id": "TD12-07",
+      "kind": "validation",
+      "input": "input-07.json",
+      "actions": null,
+      "expected": "expected-07.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（conditions[0].mode）。"
+    },
+    {
+      "id": "TD12-08",
+      "kind": "validation",
+      "input": "input-08.json",
+      "actions": null,
+      "expected": "expected-08.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（cells[0].state）。"
+    },
+    {
+      "id": "TD12-09",
+      "kind": "validation",
+      "input": "input-09.json",
+      "actions": null,
+      "expected": "expected-09.json",
+      "notes": "拒绝导入：LIMIT_EXCEEDED（options）。"
+    },
+    {
+      "id": "TD12-10",
+      "kind": "validation",
+      "input": "input-10.json",
+      "actions": null,
+      "expected": "expected-10.json",
+      "notes": "拒绝导入：LIMIT_EXCEEDED（conditions）。"
+    },
+    {
+      "id": "TD12-11",
+      "kind": "validation",
+      "input": "input-11.json",
+      "actions": null,
+      "expected": "expected-11.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（title）。"
+    },
+    {
+      "id": "TD12-12",
+      "kind": "validation",
+      "input": "input-12.json",
+      "actions": null,
+      "expected": "expected-12.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（cells[0].note）。"
+    },
+    {
+      "id": "TD12-13",
+      "kind": "validation",
+      "input": "input-13.json",
+      "actions": null,
+      "expected": "expected-13.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（options[0].label）。"
+    },
+    {
+      "id": "TD12-14",
+      "kind": "validation",
+      "input": "input-14.json",
+      "actions": null,
+      "expected": "expected-14.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（options[1].label）。"
+    },
+    {
+      "id": "TD12-15",
+      "kind": "validation",
+      "input": "input-15.json",
+      "actions": null,
+      "expected": "expected-15.json",
+      "notes": "标签含不成对代理项转义。"
+    },
+    {
+      "id": "TD12-16",
+      "kind": "validation",
+      "input": "input-16.txt",
+      "actions": null,
+      "expected": "expected-16.json",
+      "notes": "文件 131080 字节（> 128 KiB）。"
+    },
+    {
+      "id": "TD12-17",
+      "kind": "validation",
+      "input": "input-17.json",
+      "actions": null,
+      "expected": "expected-17.json",
+      "notes": "拒绝导入：DUPLICATE_ID（conditions[3].id）。"
+    }
+  ]
+}

@@ -1,0 +1,1468 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "O1",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1",
+        "C2"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "O2",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C3",
+        "C4"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "O3",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C5",
+        "C6"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "O4",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C7",
+        "C8"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "O5",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C10",
+        "C9"
+      ],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C3",
+        "C5",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C3",
+        "C5",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C3",
+        "C6",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C3",
+        "C6",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C4",
+        "C5",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C4",
+        "C5",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C4",
+        "C6",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C10",
+        "C4",
+        "C6",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C3",
+        "C5",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C3",
+        "C5",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C3",
+        "C6",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C3",
+        "C6",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C4",
+        "C5",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C4",
+        "C5",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C4",
+        "C6",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C4",
+        "C6",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C3",
+        "C5",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C3",
+        "C5",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C3",
+        "C6",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C3",
+        "C6",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C4",
+        "C5",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C4",
+        "C5",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C4",
+        "C6",
+        "C7"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C10",
+        "C2",
+        "C4",
+        "C6",
+        "C8"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C10",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C3",
+        "C5",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C3",
+        "C5",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C3",
+        "C6",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C3",
+        "C6",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C4",
+        "C5",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C4",
+        "C5",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C4",
+        "C6",
+        "C7",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C7",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C4",
+        "C6",
+        "C8",
+        "C9"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "O1"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "O2"
+          ]
+        },
+        {
+          "removedConditionId": "C6",
+          "survivingOptionIds": [
+            "O3"
+          ]
+        },
+        {
+          "removedConditionId": "C8",
+          "survivingOptionIds": [
+            "O4"
+          ]
+        },
+        {
+          "removedConditionId": "C9",
+          "survivingOptionIds": [
+            "O5"
+          ]
+        }
+      ]
+    }
+  ],
+  "possibleFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C1",
+        "C2"
+      ],
+      "satisfiedOptionIds": [
+        "O1"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C10",
+        "C9"
+      ],
+      "satisfiedOptionIds": [
+        "O5"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C3",
+        "C4"
+      ],
+      "satisfiedOptionIds": [
+        "O2"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C5",
+        "C6"
+      ],
+      "satisfiedOptionIds": [
+        "O3"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C7",
+        "C8"
+      ],
+      "satisfiedOptionIds": [
+        "O4"
+      ],
+      "pendingOptions": []
+    }
+  ],
+  "confirmedFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C1",
+        "C2"
+      ],
+      "satisfiedOptionIds": [
+        "O1"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C10",
+        "C9"
+      ],
+      "satisfiedOptionIds": [
+        "O5"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C3",
+        "C4"
+      ],
+      "satisfiedOptionIds": [
+        "O2"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C5",
+        "C6"
+      ],
+      "satisfiedOptionIds": [
+        "O3"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C7",
+        "C8"
+      ],
+      "satisfiedOptionIds": [
+        "O4"
+      ],
+      "pendingOptions": []
+    }
+  ]
+}

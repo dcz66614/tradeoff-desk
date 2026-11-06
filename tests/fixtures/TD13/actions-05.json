@@ -1,0 +1,8 @@
+[
+  {
+    "op": "setCell",
+    "optionId": "B",
+    "conditionId": "C4",
+    "state": "unknown"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "op": "beginImport",
+    "file": "import-doc.json"
+  },
+  {
+    "op": "completeImport"
+  }
+]

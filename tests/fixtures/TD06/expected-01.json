@@ -1,0 +1,90 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "A",
+      "status": "needs_check",
+      "failedConditionIds": [],
+      "unknownConditionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "optionId": "B",
+      "status": "needs_check",
+      "failedConditionIds": [],
+      "unknownConditionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "optionId": "C",
+      "status": "needs_check",
+      "failedConditionIds": [],
+      "unknownConditionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "exclusionGroups": [],
+  "possibleFrontier": [
+    {
+      "relaxedConditionIds": [],
+      "satisfiedOptionIds": [],
+      "pendingOptions": [
+        {
+          "optionId": "A",
+          "unknownConditionIds": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ]
+        },
+        {
+          "optionId": "B",
+          "unknownConditionIds": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ]
+        },
+        {
+          "optionId": "C",
+          "unknownConditionIds": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ]
+        }
+      ]
+    }
+  ],
+  "confirmedFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "satisfiedOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pendingOptions": []
+    }
+  ]
+}

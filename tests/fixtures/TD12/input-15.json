@@ -1,0 +1,1 @@
+{"schemaVersion": "1.0.0", "title": "t", "conditions": [{"id": "C1", "label": "c", "mode": "locked"}], "options": [{"id": "A", "label": "bad\ud800"}], "cells": []}

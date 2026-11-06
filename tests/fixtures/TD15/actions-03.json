@@ -1,0 +1,8 @@
+[
+  {
+    "op": "serialize"
+  },
+  {
+    "op": "parse"
+  }
+]

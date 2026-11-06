@@ -1,0 +1,8 @@
+{
+  "code": "INVALID_SCHEMA",
+  "path": "cells[0].note",
+  "preservesCurrent": true,
+  "messageContains": [
+    "200"
+  ]
+}

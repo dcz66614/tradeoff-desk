@@ -1,0 +1,62 @@
+{
+  "caseId": "TD11",
+  "title": "漏格、重复格、悬空 ID",
+  "subcases": [
+    {
+      "id": "TD11-01",
+      "kind": "validation",
+      "input": "input-01.json",
+      "actions": null,
+      "expected": "expected-01.json",
+      "notes": "拒绝导入：INCOMPLETE_MATRIX（cells）。"
+    },
+    {
+      "id": "TD11-02",
+      "kind": "validation",
+      "input": "input-02.json",
+      "actions": null,
+      "expected": "expected-02.json",
+      "notes": "拒绝导入：DUPLICATE_ID（cells[12]）。"
+    },
+    {
+      "id": "TD11-03",
+      "kind": "validation",
+      "input": "input-03.json",
+      "actions": null,
+      "expected": "expected-03.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（cells[0].optionId）。"
+    },
+    {
+      "id": "TD11-04",
+      "kind": "validation",
+      "input": "input-04.json",
+      "actions": null,
+      "expected": "expected-04.json",
+      "notes": "拒绝导入：INVALID_SCHEMA（cells[0].conditionId）。"
+    },
+    {
+      "id": "TD11-05",
+      "kind": "validation",
+      "input": "input-05.json",
+      "actions": null,
+      "expected": "expected-05.json",
+      "notes": "拒绝导入：DUPLICATE_ID（options[3].id）。"
+    },
+    {
+      "id": "TD11-06",
+      "kind": "validation",
+      "input": "input-06.json",
+      "actions": null,
+      "expected": "expected-06.json",
+      "notes": "拒绝导入：NO_OPTIONS（options）。"
+    },
+    {
+      "id": "TD11-07",
+      "kind": "validation",
+      "input": "input-07.json",
+      "actions": null,
+      "expected": "expected-07.json",
+      "notes": "拒绝导入：NO_CONDITIONS（conditions）。"
+    }
+  ]
+}

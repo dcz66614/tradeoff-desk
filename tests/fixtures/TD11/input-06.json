@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "工作坊形式选择",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "无需参与者登录",
+      "mode": "locked"
+    },
+    {
+      "id": "C2",
+      "label": "三十分钟内",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C3",
+      "label": "每人有实操",
+      "mode": "negotiable"
+    },
+    {
+      "id": "C4",
+      "label": "可导出个人作品",
+      "mode": "negotiable"
+    }
+  ],
+  "options": [],
+  "cells": []
+}

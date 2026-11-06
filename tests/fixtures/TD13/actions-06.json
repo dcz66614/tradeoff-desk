@@ -1,0 +1,11 @@
+[
+  {
+    "op": "setCell",
+    "optionId": "B",
+    "conditionId": "C4",
+    "state": "pass"
+  },
+  {
+    "op": "exportAnalysis"
+  }
+]

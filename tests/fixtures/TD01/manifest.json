@@ -1,0 +1,14 @@
+{
+  "caseId": "TD01",
+  "title": "第 11 节样例 A",
+  "subcases": [
+    {
+      "id": "TD01-01",
+      "kind": "analysis",
+      "input": "input.json",
+      "actions": null,
+      "expected": "expected.json",
+      "notes": "样例 A：两排除组、两类各两路线。"
+    }
+  ]
+}

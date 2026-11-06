@@ -1,0 +1,11 @@
+{
+  "final": {
+    "serializedFile": "expected-serialized.txt",
+    "sha256": "f65801da33daf69ef896adc78cff25954bd5b5cc216d5d9d700e8901f4d6b774"
+  },
+  "steps": [
+    {
+      "serialized": true
+    }
+  ]
+}

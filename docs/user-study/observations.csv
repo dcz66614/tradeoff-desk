@@ -1,0 +1,1 @@
+participant_id,task_id,method,order_in_session,start_time,end_time,total_seconds,entry_seconds,revisions,completed,q1_a,q1_b,q1_c,q2,q3_i,q3_ii,q3_iii,q4_i,q4_ii,score,relaxation_as_verified,locked_violations,reuse_willingness,notes

@@ -1,0 +1,28 @@
+{
+"date": "2026-11-06",
+"document_qa": [
+{"all_pages_viewed": true, "body_blocks": 206, "code_blocks": 7, "content_parity": "PASS", "external_hyperlinks": 18, "file": "PROJECT_BOOK.docx", "font": "Noto Sans CJK SC", "headings": 51, "lists": 3, "matches_markdown": "PROJECT_BOOK.md", "page_size": "Letter portrait", "pages": 26, "tables": 12, "visual_qa": "PASS"},
+{"all_pages_viewed": true, "body_blocks": 358, "code_blocks": 28, "content_parity": "PASS", "external_hyperlinks": 10, "file": "IMPLEMENTATION_PLAN.docx", "font": "Noto Sans CJK SC", "headings": 39, "lists": 10, "matches_markdown": "IMPLEMENTATION_PLAN.md", "page_size": "Letter portrait", "pages": 34, "tables": 7, "visual_qa": "PASS"}
+],
+"drive_folder_url": "https://drive.google.com/drive/folders/1nyEk1SvGlRsmWv-Xo7e_-JGOKXOtxJzc",
+"files": [
+{"bytes": 48181, "drive_raw_bytes_verified": true, "drive_url": "https://drive.google.com/file/d/1yueBagP8hssTyCMbfjQveEFqQnJ_Q5hX/view", "path": "PROJECT_BOOK.md", "sha256": "cdcf755255cce80d535ea0c54775817918f70b12fd2f4af9eba836b4607e6bb5"},
+{"bytes": 70284, "drive_raw_bytes_verified": true, "drive_url": "https://drive.google.com/file/d/1piz_mAlHAebzL4nXAuYAHdkKPUChfdhe/view", "path": "PROJECT_BOOK.docx", "sha256": "326a033996e2da06b037326833bec04ac45b6a77fa39b3b2ad0645930b24d783"},
+{"bytes": 63594, "drive_raw_bytes_verified": true, "drive_url": "https://drive.google.com/file/d/1xtcZQ5IQS2V5YGQOPWMZhFINN77u6E6v/view", "path": "IMPLEMENTATION_PLAN.md", "sha256": "ff69cb3838299432471b941eb6917da6194447c6fcbc03b8b602698d895aff3a"},
+{"bytes": 75991, "drive_raw_bytes_verified": true, "drive_url": "https://drive.google.com/file/d/1ZcUw0ST-mgNA-bm2ZO9p2EGbfciQV4gG/view", "path": "IMPLEMENTATION_PLAN.docx", "sha256": "c3807c4906a834d2957bca3b94935bbfc227cf7bce440f69527b21f3ed29b9e8"},
+{"bytes": 51870, "drive_raw_bytes_verified": true, "drive_url": "https://drive.google.com/file/d/1kOX-7VuVehzBBFnvb2xK7DYYCB5I6QAb/view", "path": "IDEATION_REPORT.md", "sha256": "fc91daaf1d5428c6b718b9565f5de10e8c68e8bbc99da48305377f5b8ccf751a"}
+],
+"hash_boundary": "清单仅哈希上述5个正式文档；不自指，不含后生成ZIP的哈希。ZIP哈希记录于FACTORY_INDEX与交付回执。",
+"ideation": {"clusters": 5, "formal_project_count": 1, "fully_evaluated_candidates": 8, "hypothetical_RICE": true, "pain_seeds": 20, "rejected": 2, "retained": 6, "top_three": ["取舍台", "数量口径板", "撤扶练习台"]},
+"implementation": {"atomic_tasks": 14, "buffer_hours": 16, "estimated_hours": 64, "product_code_implemented_in_this_session": false, "product_tests": "NOT_RUN", "user_value": "USER_VALUE_NOT_MEASURED", "vm_performance": "NOT_MEASURED"},
+"name_en": "Tradeoff Desk",
+"name_zh": "取舍台",
+"project_id": "P013",
+"required_spec_files": 4,
+"retrieved_at": {"user_local": "2026-11-06T12:12:31.979+00:00", "user_timezone": "Europe/London", "utc": "2026-11-06T12:12:31.979Z"},
+"review_rule": "本立项对话独立终审；超过5轮仍未通过才携完整历史转入取舍台 终审续审。",
+"scope": "本清单仅证明完整规范文件的交付、同版与版式核查；不代表产品终审PASS。",
+"slug": "tradeoff-desk",
+"spec_version": "1.0.0",
+"status": "FORMALLY_APPROVED / SPECIFICATION"
+}

@@ -1,0 +1,129 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "A",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C2"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "B",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [
+    {
+      "conditionIds": [
+        "C2",
+        "C3"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "A"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C4"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "A"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C2",
+        "C5"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "A"
+          ]
+        },
+        {
+          "removedConditionId": "C5",
+          "survivingOptionIds": [
+            "B"
+          ]
+        }
+      ]
+    }
+  ],
+  "possibleFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C2"
+      ],
+      "satisfiedOptionIds": [
+        "A"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "satisfiedOptionIds": [
+        "B"
+      ],
+      "pendingOptions": []
+    }
+  ],
+  "confirmedFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C2"
+      ],
+      "satisfiedOptionIds": [
+        "A"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "satisfiedOptionIds": [
+        "B"
+      ],
+      "pendingOptions": []
+    }
+  ]
+}

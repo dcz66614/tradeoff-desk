@@ -1,0 +1,26 @@
+{
+  "final": {
+    "importApplied": false,
+    "docUnchanged": true,
+    "dataRevision": 4,
+    "phase": "draft",
+    "analysis": null,
+    "selection": null
+  },
+  "steps": [
+    {
+      "importPending": true
+    },
+    {
+      "phase": "draft",
+      "dataRevision": 4,
+      "analysis": null,
+      "selection": null,
+      "importPending": true
+    },
+    {
+      "importApplied": false,
+      "notice": "state-changed"
+    }
+  ]
+}

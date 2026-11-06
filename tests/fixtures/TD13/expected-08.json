@@ -1,0 +1,30 @@
+{
+  "final": {
+    "phase": "analyzed",
+    "dataRevision": 1,
+    "analysisRevision": 1,
+    "analysis": "present",
+    "selection": {
+      "frontier": "confirmed",
+      "relaxedConditionIds": [
+        "C2",
+        "C4"
+      ]
+    }
+  },
+  "steps": [
+    {
+      "phase": "analyzed",
+      "dataRevision": 1,
+      "analysisRevision": 1,
+      "analysis": "present",
+      "selection": {
+        "frontier": "confirmed",
+        "relaxedConditionIds": [
+          "C2",
+          "C4"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "A",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C3",
+        "C4"
+      ],
+      "unknownConditionIds": []
+    },
+    {
+      "optionId": "B",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C2"
+      ],
+      "unknownConditionIds": [
+        "C4"
+      ]
+    },
+    {
+      "optionId": "B2",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C2"
+      ],
+      "unknownConditionIds": [
+        "C4"
+      ]
+    },
+    {
+      "optionId": "C",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1"
+      ],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [
+    {
+      "conditionIds": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "C"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "B",
+            "B2"
+          ]
+        },
+        {
+          "removedConditionId": "C3",
+          "survivingOptionIds": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "conditionIds": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "C"
+          ]
+        },
+        {
+          "removedConditionId": "C2",
+          "survivingOptionIds": [
+            "B",
+            "B2"
+          ]
+        },
+        {
+          "removedConditionId": "C4",
+          "survivingOptionIds": [
+            "A"
+          ]
+        }
+      ]
+    }
+  ],
+  "possibleFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C2"
+      ],
+      "satisfiedOptionIds": [],
+      "pendingOptions": [
+        {
+          "optionId": "B",
+          "unknownConditionIds": [
+            "C4"
+          ]
+        },
+        {
+          "optionId": "B2",
+          "unknownConditionIds": [
+            "C4"
+          ]
+        }
+      ]
+    },
+    {
+      "relaxedConditionIds": [
+        "C3",
+        "C4"
+      ],
+      "satisfiedOptionIds": [
+        "A"
+      ],
+      "pendingOptions": []
+    }
+  ],
+  "confirmedFrontier": [
+    {
+      "relaxedConditionIds": [
+        "C2",
+        "C4"
+      ],
+      "satisfiedOptionIds": [
+        "B",
+        "B2"
+      ],
+      "pendingOptions": []
+    },
+    {
+      "relaxedConditionIds": [
+        "C3",
+        "C4"
+      ],
+      "satisfiedOptionIds": [
+        "A"
+      ],
+      "pendingOptions": []
+    }
+  ]
+}

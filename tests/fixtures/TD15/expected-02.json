@@ -1,0 +1,24 @@
+{
+  "final": {
+    "exclusionGroupCount": 32,
+    "possibleRouteCount": 5,
+    "confirmedRouteCount": 5,
+    "truncated": false,
+    "firstPageGroups": 6,
+    "remainingGroups": 26,
+    "allWitnessesPresent": true
+  },
+  "steps": [
+    {
+      "analyzed": true
+    },
+    {
+      "exported": "json",
+      "groups": 32
+    },
+    {
+      "exported": "md",
+      "groups": 32
+    }
+  ]
+}

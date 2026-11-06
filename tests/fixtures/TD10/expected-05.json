@@ -1,0 +1,30 @@
+{
+  "definitionVersion": "1.0.0",
+  "baseline": [
+    {
+      "optionId": "X",
+      "status": "excluded",
+      "failedConditionIds": [
+        "C1"
+      ],
+      "unknownConditionIds": []
+    }
+  ],
+  "exclusionGroups": [
+    {
+      "conditionIds": [
+        "C1"
+      ],
+      "witnesses": [
+        {
+          "removedConditionId": "C1",
+          "survivingOptionIds": [
+            "X"
+          ]
+        }
+      ]
+    }
+  ],
+  "possibleFrontier": [],
+  "confirmedFrontier": []
+}

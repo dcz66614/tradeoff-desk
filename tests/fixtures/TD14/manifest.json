@@ -1,0 +1,38 @@
+{
+  "caseId": "TD14",
+  "title": "导入期间编辑或清空",
+  "subcases": [
+    {
+      "id": "TD14-01",
+      "kind": "workflow",
+      "input": "initial-01.json",
+      "actions": "actions-01.json",
+      "expected": "expected-01.json",
+      "notes": "迟到导入不得覆盖新状态。"
+    },
+    {
+      "id": "TD14-02",
+      "kind": "workflow",
+      "input": "initial-02.json",
+      "actions": "actions-02.json",
+      "expected": "expected-02.json",
+      "notes": "迟到导入不得覆盖新状态。"
+    },
+    {
+      "id": "TD14-03",
+      "kind": "workflow",
+      "input": "initial-03.json",
+      "actions": "actions-03.json",
+      "expected": "expected-03.json",
+      "notes": "迟到导入不得覆盖新状态。"
+    },
+    {
+      "id": "TD14-04",
+      "kind": "workflow",
+      "input": "initial-04.json",
+      "actions": "actions-04.json",
+      "expected": "expected-04.json",
+      "notes": "迟到导入不得覆盖新状态。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "reportSchemaVersion": "1.0.0",
+  "definitionVersion": "1.0.0",
+  "case": {
+    "schemaVersion": "1.0.0",
+    "title": "导入测试案例",
+    "conditions": [
+      {
+        "id": "C1",
+        "label": "费用可报销",
+        "mode": "locked"
+      },
+      {
+        "id": "C2",
+        "label": "两小时内",
+        "mode": "negotiable"
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "label": "线上研讨"
+      },
+      {
+        "id": "B",
+        "label": "线下工作坊"
+      }
+    ],
+    "cells": [
+      {
+        "optionId": "A",
+        "conditionId": "C1",
+        "state": "pass",
+        "note": ""
+      },
+      {
+        "optionId": "A",
+        "conditionId": "C2",
+        "state": "unknown",
+        "note": ""
+      },
+      {
+        "optionId": "B",
+        "conditionId": "C1",
+        "state": "fail",
+        "note": ""
+      },
+      {
+        "optionId": "B",
+        "conditionId": "C2",
+        "state": "pass",
+        "note": ""
+      }
+    ]
+  },
+  "analysis": {},
+  "selection": null
+}

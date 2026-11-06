@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "全锁定双候选",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "条件一",
+      "mode": "locked"
+    },
+    {
+      "id": "C2",
+      "label": "条件二",
+      "mode": "locked"
+    }
+  ],
+  "options": [
+    {
+      "id": "X",
+      "label": "方案甲"
+    },
+    {
+      "id": "Y",
+      "label": "方案乙"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "X",
+      "conditionId": "C1",
+      "state": "pass",
+      "note": ""
+    },
+    {
+      "optionId": "X",
+      "conditionId": "C2",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "Y",
+      "conditionId": "C1",
+      "state": "fail",
+      "note": ""
+    },
+    {
+      "optionId": "Y",
+      "conditionId": "C2",
+      "state": "pass",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "caseId": "TD06",
+  "title": "仅可协商未知条件",
+  "subcases": [
+    {
+      "id": "TD06-01",
+      "kind": "analysis",
+      "input": "input-01.json",
+      "actions": null,
+      "expected": "expected-01.json",
+      "notes": "全部条件 negotiable、全部未知；放宽全部条件后保留条件 0 条。"
+    },
+    {
+      "id": "TD06-02",
+      "kind": "analysis",
+      "input": "input-02.json",
+      "actions": null,
+      "expected": "expected-02.json",
+      "notes": "C1 locked 且全部 pass；C2–C4 negotiable、全部未知。"
+    }
+  ]
+}

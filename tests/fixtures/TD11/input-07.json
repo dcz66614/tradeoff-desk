@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "工作坊形式选择",
+  "conditions": [],
+  "options": [
+    {
+      "id": "A",
+      "label": "屏幕演示"
+    },
+    {
+      "id": "B",
+      "label": "结对练习"
+    },
+    {
+      "id": "C",
+      "label": "账号制实验"
+    }
+  ],
+  "cells": []
+}

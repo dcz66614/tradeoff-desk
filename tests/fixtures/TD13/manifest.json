@@ -1,0 +1,78 @@
+{
+  "caseId": "TD13",
+  "title": "改格、改名、改备注、改模式",
+  "subcases": [
+    {
+      "id": "TD13-01",
+      "kind": "workflow",
+      "input": "initial-01.json",
+      "actions": "actions-01.json",
+      "expected": "expected-01.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-02",
+      "kind": "workflow",
+      "input": "initial-02.json",
+      "actions": "actions-02.json",
+      "expected": "expected-02.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-03",
+      "kind": "workflow",
+      "input": "initial-03.json",
+      "actions": "actions-03.json",
+      "expected": "expected-03.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-04",
+      "kind": "workflow",
+      "input": "initial-04.json",
+      "actions": "actions-04.json",
+      "expected": "expected-04.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-05",
+      "kind": "workflow",
+      "input": "initial-05.json",
+      "actions": "actions-05.json",
+      "expected": "expected-05.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-06",
+      "kind": "workflow",
+      "input": "initial-06.json",
+      "actions": "actions-06.json",
+      "expected": "expected-06.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-07",
+      "kind": "workflow",
+      "input": "initial-07.json",
+      "actions": "actions-07.json",
+      "expected": "expected-07.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-08",
+      "kind": "workflow",
+      "input": "initial-08.json",
+      "actions": "actions-08.json",
+      "expected": "expected-08.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    },
+    {
+      "id": "TD13-09",
+      "kind": "workflow",
+      "input": "initial-09.json",
+      "actions": "actions-09.json",
+      "expected": "expected-09.json",
+      "notes": "编辑失效 / 幂等 / 导出错误 / 切换路线。"
+    }
+  ]
+}

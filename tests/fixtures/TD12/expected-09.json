@@ -1,0 +1,5 @@
+{
+  "code": "LIMIT_EXCEEDED",
+  "path": "options",
+  "preservesCurrent": true
+}

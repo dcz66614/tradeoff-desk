@@ -1,0 +1,8 @@
+{
+  "code": "INVALID_SCHEMA",
+  "path": "cells[0].optionId",
+  "preservesCurrent": true,
+  "messageContains": [
+    "Z"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "final": {
+    "phase": "analyzed",
+    "dataRevision": 1,
+    "analysisRevision": 1,
+    "analysis": "present",
+    "selection": {
+      "frontier": "possible",
+      "relaxedConditionIds": [
+        "C2"
+      ]
+    }
+  },
+  "steps": [
+    {
+      "error": {
+        "code": "INVALID_SCHEMA",
+        "path": "selection"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "code": "INVALID_SCHEMA",
+  "path": "title",
+  "preservesCurrent": true,
+  "messageContains": [
+    "80"
+  ]
+}

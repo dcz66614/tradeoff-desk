@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "单候选单条件",
+  "conditions": [
+    {
+      "id": "C1",
+      "label": "唯一条件",
+      "mode": "locked"
+    }
+  ],
+  "options": [
+    {
+      "id": "X",
+      "label": "唯一候选"
+    }
+  ],
+  "cells": [
+    {
+      "optionId": "X",
+      "conditionId": "C1",
+      "state": "fail",
+      "note": ""
+    }
+  ]
+}
